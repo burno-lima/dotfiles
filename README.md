@@ -11,6 +11,7 @@ I wrote more about how I use these tools in [this post](https://burno-lima.githu
 - [**Neovim**](https://neovim.io) — editor (0.12+ with native `vim.pack`)
 - [**mise**](https://mise.jdx.dev) — tool version manager (`neovim`, `lazygit`, `btop`, `tree-sitter`, `go`, `node`, `rust`)
 - [**Lazygit**](https://github.com/jesseduffield/lazygit) — Git terminal UI (installed via `mise`)
+- [**GitHub CLI**](https://cli.github.com) (`gh`) — GitHub from the terminal (mostly used by AI agents)
 - [**btop**](https://github.com/aristocratos/btop) — terminal resource monitor (installed via `mise`)
 
 ## AI agent tools
