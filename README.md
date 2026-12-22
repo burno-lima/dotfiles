@@ -5,10 +5,18 @@ My personal dotfiles — just the configs I use day to day.
 ## What's included
 
 - [**Ghostty**](https://ghostty.org) — terminal
-- [**Zellij**](https://zellij.dev) — terminal multiplexer
-- [**Fish**](https://fishshell.com) — shell
-- [**Neovim**](https://neovim.io) — editor ([LazyVim](https://www.lazyvim.org))
-- [**mise**](https://mise.jdx.dev) — tool version manager
+- [**Fish**](https://fishshell.com) — shell ([Tide](https://github.com/IlanCosman/tide) + [Fisher](https://github.com/jorgebucaran/fisher))
+- [**Neovim**](https://neovim.io) — editor (0.12+ with native `vim.pack`)
+- [**mise**](https://mise.jdx.dev) — tool version manager (`neovim`, `lazygit`, `btop`, `tree-sitter`, `go`, `node`, `rust`)
+- [**Lazygit**](https://github.com/jesseduffield/lazygit) — Git terminal UI (installed via `mise`)
+- [**btop**](https://github.com/aristocratos/btop) — terminal resource monitor (installed via `mise`)
+
+## AI agent tools
+
+- [**Claude Code**](https://code.claude.com) — main AI coding agent in the terminal
+- [**Antigravity**](https://antigravity.google) — AI coding agent CLI (`agy`)
+- [**OpenCode**](https://opencode.ai) — open-source AI coding agent
+- [**ai-memory**](https://github.com/akitaonrails/ai-memory) — long-term memory across agent sessions
 
 ## Theme
 
