@@ -4,6 +4,8 @@ My personal dotfiles — just the configs I use day to day.
 
 I wrote more about how I use these tools in [this post](https://burno-lima.github.io/en/posts/what-i-use-to-develop-with-ai-agents/).
 
+![Ghostty running Neovim, Antigravity, and Lazygit side by side](https://burno-lima.github.io/images/setup-terminal.png)
+
 ## What's included
 
 - [**Ghostty**](https://ghostty.org) — terminal
